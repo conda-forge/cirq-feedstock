@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.7.0"
+  version: "1.8.0"
   home: https://quantumai.google/cirq
   summary: >-
     Python package for writing, manipulating, and running quantum circuits
@@ -15,7 +15,7 @@ recipe:
 
 source:
   url: https://github.com/quantumlib/Cirq/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 671f6d5a82d7d16375839eaacc171ba13b085c811639e7e37f2f41f676e1fe03
+  sha256: 96bfa12051aeb3cde1596300f5104184bbf8232bfbce538d18500090f666fb08
 
 build:
   number: 0
